@@ -22,12 +22,14 @@
 @font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2")}
 @font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2")}
 @font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:500;font-display:swap;src:url(fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2")}
-/* VOICE: sobrio, contemplativo, mucho aire; pocos tonos.
-   IDEA: la página se ordena como el propio yermo: una iglesia blanca y celdas alrededor, en la dehesa.
+@font-face{font-family:"Cormorant SC";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/cormorant-sc-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Cormorant SC";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/cormorant-sc-latin-600-normal.woff2) format("woff2")}
+/* VOICE: monástico, sobrio, contemplativo; pocos tonos y mucho aire.
+   IDEA: la página se lee como un breviario: rúbricas en granate, cruces, capitulares, versalitas y un versículo latino al abrir cada sección.
    PICTURE: fotos aéreas del yermo en la dehesa (abril de 2026).
-   COLOUR/TYPE: blanco de cal y hábito, verde de encina, granate como acento; Cormorant Garamond + Georgia.
+   COLOUR/TYPE: papel de libro de coro, tinta sepia y rúbrica granate; Cormorant Garamond y Cormorant SC + Georgia justificada.
    LAYOUT: bandas a todo lo ancho, columna de lectura de 68ch, cronología con fechas colgadas. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111511);--stone:light-dark(#f2f0ea,#1a201a);--ink:light-dark(#1d1b18,#ebe7de);--soft:light-dark(#5b564e,#b4aea2);--oak:light-dark(#2f4a2c,#9db592);--gran:light-dark(#7a1f2b,#e08c97);--line:light-dark(#dcd8ce,#2d352c)}
+:root{color-scheme:light dark;--bg:light-dark(#fbf8f1,#14110e);--stone:light-dark(#f2ebdd,#1c1813);--ink:light-dark(#231e19,#ece4d6);--soft:light-dark(#6b6257,#b0a593);--oak:light-dark(#4a3826,#d2bc93);--gran:light-dark(#8e1c22,#e0898f);--line:light-dark(#d9cfbd,#3a3229)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
@@ -53,7 +55,7 @@ nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-s
 @media(max-width:900px){nav{position:static}}
 </style>
 <nav aria-label="Secciones"><div class="scroll">
-  <a class="brand" href="#inicio">Yermo de la Inmaculada</a>
+  <a class="brand" href="#inicio" aria-label="Inicio">✠</a>
   <a href="#yermo">El yermo</a><a href="#historia">Historia</a><a href="#vida">La vida</a><a href="#beatos">Los beatos</a><a href="#camaldula">La Camáldula</a><a href="#galeria">Imágenes</a><a href="#visitar">Visitar</a>
 </div></nav>
 
@@ -69,17 +71,20 @@ nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-s
 .photo{margin:28px 0 0}.photo img{width:100%;height:auto;display:block;border-radius:4px}.photo figcaption{margin-top:8px}
 @media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}}
 </style>
-<header class="band" id="inicio"><div class="wrap hero">
-  <div>
-    <h1><span>Eremitas Camaldulenses de Monte Corona</span>Yermo Camaldulense de la Inmaculada Concepción</h1>
-    <p class="lead">Una comunidad de monjes ermitaños asentada desde 2023 en la finca El Jardal, en plena dehesa de Los Pedroches, entre Villaralto y Fuente la Lancha (término de Hinojosa del Duque, Córdoba).</p>
-    <p>Es el segundo yermo de la Congregación en España, fundado desde el de Nuestra Señora de Herrera, y se levanta en tierras que pertenecieron a dos beatos mártires de Villaralto.</p>
-    <p class="motto">O beata solitudo, o sola beatitudo!<small>«¡Oh bienaventurada soledad, oh única bienaventuranza!», lema tradicional de la vida eremítica.</small></p>
-  </div>
+<header class="band" id="inicio"><div class="wrap portada">
+  <p class="cruz" aria-hidden="true">✠</p>
+  <p class="sc">Eremitas Camaldulenses de Monte Corona</p>
+  <h1>Yermo Camaldulense<br>de la Inmaculada Concepción</h1>
+  <div class="filete" aria-hidden="true"></div>
+  <p class="motto">O beata solitudo, o sola beatitudo!</p>
+  <p class="note">«¡Oh bienaventurada soledad, oh única bienaventuranza!», lema tradicional de la vida eremítica.</p>
   <figure class="scene">
-    <img src="img/portada-800.webp" srcset="img/portada-800.webp 800w, img/portada-1600.webp 1600w" sizes="(max-width:700px) 100vw, 60vw" width="800" height="600" decoding="async" alt="Vista aérea del yermo: la casa del antiguo cortijo, el porche con espadaña y, al fondo del compás, la iglesia blanca entre encinas">
+    <img src="img/portada-800.webp" srcset="img/portada-800.webp 800w, img/portada-1600.webp 1600w" sizes="(max-width:1100px) 100vw, 1040px" width="800" height="600" decoding="async" alt="Vista aérea del yermo: la casa del antiguo cortijo, el porche con espadaña y, al fondo del compás, la iglesia blanca entre encinas">
     <figcaption class="note">La casa del antiguo cortijo, el porche de entrada y, al fondo del compás, la iglesia de la Inmaculada. Foto: Pablo Santana, abril de 2026.</figcaption>
   </figure>
+  <div class="read entrada">
+    <p class="capital">Una comunidad de monjes ermitaños vive desde 2023 en la finca El Jardal, en plena dehesa de Los Pedroches, entre Villaralto y Fuente la Lancha (término de Hinojosa del Duque, Córdoba). Es el segundo yermo de la Congregación en España, fundado desde el de Nuestra Señora de Herrera, y se levanta en tierras que pertenecieron a dos beatos mártires de Villaralto.</p>
+  </div>
 </div></header>
 
 <style>
@@ -92,9 +97,10 @@ nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-s
 </style>
 <section class="band stone" id="yermo"><div class="wrap">
   <h2>El yermo</h2>
+  <p class="epi"><i lang="la">Ecce elongavi fugiens, et mansi in solitudine.</i><span>Me alejé huyendo y habité en la soledad. Salmo 54, 8 (Vulgata).</span></p>
   <div class="two">
     <div class="read">
-      <p>En la tradición camaldulense, un <em>yermo</em> es un monasterio de ermitaños: cada monje vive solo en su celda, una casita independiente con su pequeño huerto, y la comunidad se reúne en la iglesia para la liturgia. Une así la soledad del eremita con la regla, la obediencia y la vida común de los monjes benedictinos.</p>
+      <p class="capital">En la tradición camaldulense, un <em>yermo</em> es un monasterio de ermitaños: cada monje vive solo en su celda, una casita independiente con su pequeño huerto, y la comunidad se reúne en la iglesia para la liturgia. Une así la soledad del eremita con la regla, la obediencia y la vida común de los monjes benedictinos.</p>
       <p>El de la Inmaculada se encuentra en la finca El Jardal, una dehesa de encinas donde, según quienes lo han visitado, Los Pedroches empiezan a parecerse a Extremadura. Se levantó a partir de un antiguo cortijo con una pequeña capilla, y las obras —entrada al recinto, dependencias comunes y ermitas— se han pagado con donativos y con la ayuda del Cabildo de la Catedral de Córdoba.</p>
     </div>
     <div class="read">
@@ -138,6 +144,7 @@ nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-s
 </style>
 <section class="band" id="historia"><div class="wrap">
   <h2>Historia</h2>
+  <p class="epi"><i lang="la">Memor fui dierum antiquorum.</i><span>Me acordé de los días antiguos. Salmo 142, 5 (Vulgata).</span></p>
   <p class="read">La fundación es reciente, pero recoge tres hilos antiguos: la familia eremítica de san Romualdo, la tradición de ermitaños de Córdoba y la memoria de los mártires de Villaralto.</p>
   <div class="tlcols">
   <div><h3>Raíces</h3>
@@ -175,9 +182,10 @@ nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-s
 </style>
 <section class="band stone" id="vida"><div class="wrap">
   <h2>La vida en el yermo</h2>
+  <p class="epi"><i lang="la">Sede in cella quasi in paradiso.</i><span>Siéntate en la celda como en el paraíso. Regla breve de san Romualdo.</span></p>
   <div class="day">
     <div class="read">
-      <p>La jornada gira en torno a la oración litúrgica, desde Maitines, a las cuatro de la madrugada, hasta Completas, con siete Horas litúrgicas en común al día y dos ratos de lectio divina, y se completa con trabajo y estudio o lectura. El Oficio divino se canta en tono recto, sobrio y sin melodía. A las 19:30 la comunidad se reúne en capítulo antes de Completas.</p>
+      <p class="capital">La jornada gira en torno a la oración litúrgica, desde Maitines, a las cuatro de la madrugada, hasta Completas, con siete Horas litúrgicas en común al día y dos ratos de lectio divina, y se completa con trabajo y estudio o lectura. El Oficio divino se canta en tono recto, sobrio y sin melodía. A las 19:30 la comunidad se reúne en capítulo antes de Completas.</p>
       <p>Los camaldulenses tienen identidad benedictina; lo que los distingue de benedictinos, cistercienses y trapenses es el carácter eremítico. Como los cartujos, combinan la soledad de la celda con elementos comunitarios. Entre sus rasgos destacan la oración litúrgica en común, la discreción benedictina y la acogida de huéspedes.</p>
       <p>Es una vocación minoritaria, pensada para comunidades pequeñas, en torno a seis ermitaños, y los yermos suelen contar con doce celdas.</p>
     </div>
@@ -207,10 +215,12 @@ nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-s
 .card p{margin:.4em 0}
 @media(max-width:800px){.beatos{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="beatos"><div class="wrap beatos">
+<section class="band" id="beatos"><div class="wrap">
+  <h2>Los beatos de El Jardal</h2>
+  <p class="epi"><i lang="la">Pretiosa in conspectu Domini mors sanctorum eius.</i><span>Mucho le cuesta al Señor la muerte de sus fieles. Salmo 115, 15 (Vulgata).</span></p>
+  <div class="beatos">
   <div class="read">
-    <h2>Los beatos de El Jardal</h2>
-    <p>La finca El Jardal, de 181 hectáreas, perteneció a los beatos <strong>Isidoro Fernández Rubio</strong> e <strong>Isidra Fernández Palomero</strong>, naturales de Villaralto. Él era labrador; ella, presidenta de la Acción Católica local. Se casaron en la parroquia de Villaralto el 25 de diciembre de 1918 y tuvieron tres hijos: Isidoro, Francisco e Isidra.</p>
+    <p class="capital">La finca El Jardal, de 181 hectáreas, perteneció a los beatos <strong>Isidoro Fernández Rubio</strong> e <strong>Isidra Fernández Palomero</strong>, naturales de Villaralto. Él era labrador; ella, presidenta de la Acción Católica local. Se casaron en la parroquia de Villaralto el 25 de diciembre de 1918 y tuvieron tres hijos: Isidoro, Francisco e Isidra.</p>
     <p>En el verano de 1936, durante la persecución religiosa, dejaron a sus hijos con familiares en Dos Torres. Al intentar volver fueron detenidos, y el 16 de agosto de 1936 los mataron en la mina de Cantos Blancos, en Alcaracejos. La Iglesia reconoció que murieron por odio a la fe, y el papa Francisco los beatificó, junto a Elías Medina y 126 compañeros, el 16 de octubre de 2021 en la catedral de Córdoba.</p>
     <p>Los monjes los tienen por copatronos del yermo, y su retrato preside una de las salas de la casa.</p>
     <p>Dos de sus hijos, Francisco e Isidra Fernández Fernández, dejaron en testamento la finca al Obispado de Córdoba. De ella se reservó una parte para el nuevo yermo.</p>
@@ -221,6 +231,7 @@ nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-s
     <p>Desde el 26 de noviembre de 2021 la parroquia de San Pedro Apóstol de Villaralto tiene un retablo dedicado al matrimonio, obra del escultor Antonio Bernal, bendecido por el obispo Demetrio Fernández.</p>
 
   </aside>
+</div>
 </div></section>
 
 <style>
@@ -230,6 +241,7 @@ nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-s
 </style>
 <section class="band stone" id="camaldula"><div class="wrap">
   <h2>La Camáldula</h2>
+  <p class="epi"><i lang="la">Iesu, mel meum, dulce desiderium.</i><span>Jesús, miel mía, dulce deseo. Oración atribuida a san Romualdo.</span></p>
   <div class="cols">
     <div><h3>San Romualdo</h3><figure class="photo" style="margin:0 0 12px"><img src="img/romualdo-678.webp" srcset="img/romualdo-678.webp 678w" sizes="(max-width:860px) 100vw, 33vw" width="678" height="900" loading="lazy" decoding="async" alt="Icono de san Romualdo con un libro abierto y una pequeña iglesia"><figcaption class="note">Icono de san Romualdo en la casa.</figcaption></figure><p>Monje de Rávena, muerto en 1027, fundó o reformó muchos monasterios y ermitas. Hacia 1012 levantó en la diócesis de Arezzo el yermo de Camaldoli, que da nombre a la orden. Su fiesta es el 19 de junio.</p></div>
     <div><h3>Monte Corona</h3><figure class="photo" style="margin:0 0 12px"><img src="img/giustiniani-678.webp" srcset="img/giustiniani-678.webp 678w" sizes="(max-width:860px) 100vw, 33vw" width="678" height="900" loading="lazy" decoding="async" alt="Azulejo azul y amarillo del beato Pablo Giustiniani escribiendo junto a un crucifijo"><figcaption class="note">El beato Pablo Giustiniani, en un azulejo de la portería.</figcaption></figure><p>En el siglo XVI el beato Pablo Giustiniani impulsó una reforma de vida eremítica más estricta, origen de la Congregación de Eremitas Camaldulenses de Monte Corona, cuya familia cumplió 500 años en 2024. Tiene yermos en Italia, Polonia, España, Colombia y Venezuela, entre otros países.</p></div>
@@ -254,6 +266,7 @@ nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-s
 </style>
 <section class="band stone" id="galeria"><div class="wrap">
   <h2>Imágenes</h2>
+  <p class="epi"><i lang="la">Venite et videte opera Domini.</i><span>Venid a ver las obras del Señor. Salmo 45, 9 (Vulgata).</span></p>
   <h3>El yermo hoy</h3>
   <div class="gal">
     <figure><a href="img/fachada-800.webp" data-cap="La fachada de la iglesia, consagrada en 2026, con su compás cerrado"><img src="img/fachada-800.webp" srcset="img/fachada-800.webp 800w" sizes="(max-width:480px) 100vw, (max-width:800px) 50vw, 380px" width="800" height="600" loading="lazy" decoding="async" alt="La fachada de la iglesia, consagrada en 2026, con su compás cerrado"></a><figcaption class="note">La fachada de la iglesia, consagrada en 2026, con su compás cerrado</figcaption></figure>
@@ -288,9 +301,11 @@ nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-s
 .steps{margin:0;padding-left:1.3em}.steps li{margin:.4em 0}
 @media(max-width:800px){.visit{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="band" id="visitar"><div class="wrap visit">
+<section class="band" id="visitar"><div class="wrap">
+  <h2>Visitar</h2>
+  <p class="epi"><i lang="la">Ave Maria purissima. — Sine labe concepta.</i><span>«Ave María purísima. — Sin pecado concebida», saludo tradicional al llegar.</span></p>
+  <div class="visit">
   <div class="read">
-    <h2>Visitar</h2>
     <h3>Cómo llegar</h3>
     <ol class="steps">
       <li>Desde Villaralto o desde Fuente la Lancha, tomar la pequeña carretera que une ambos pueblos, al norte de Córdoba, en Los Pedroches.</li>
@@ -310,6 +325,7 @@ nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-s
     <h3 style="margin-top:28px">Vocaciones</h3>
     <p>Quien sienta la llamada a la vida eremítica camaldulense puede dirigirse a la comunidad a través del Obispado. Contacto propio del yermo: <span class="tag">en estudio</span></p>
   </div>
+</div>
 </div></section>
 
 <style>
@@ -333,8 +349,48 @@ footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
   <p class="note">Las informaciones marcadas «en estudio» no se han podido verificar en fuentes públicas.</p>
 </div></section>
 
-<footer class="band"><div class="wrap">Yermo Camaldulense de la Inmaculada Concepción · Villaralto – Hinojosa del Duque (Córdoba)<br>Página informativa no oficial, elaborada por Pablo Santana. Fotografías: Pablo Santana y Diócesis de Córdoba. <a href="#fuentes">Fuentes</a>. Última revisión: 17 de diciembre de 2026.</div></footer>
+<footer class="band"><div class="wrap"><p class="cruz" aria-hidden="true">✠</p><p class="uiogd"><i lang="la">Ut in omnibus glorificetur Deus</i></p>Yermo Camaldulense de la Inmaculada Concepción · Villaralto – Hinojosa del Duque (Córdoba)<br>Página informativa no oficial, elaborada por Pablo Santana. Fotografías: Pablo Santana y Diócesis de Córdoba. <a href="#fuentes">Fuentes</a>. Última revisión: 17 de diciembre de 2026.</div></footer>
 
+<style>
+/* Estilo monástico */
+.sc,nav a,.facts dt,.tlcols h3,h3{font-family:"Cormorant SC","Cormorant Garamond",Georgia,serif;letter-spacing:.04em}
+h3{font-weight:600;color:var(--oak)}
+h2{text-align:center;color:var(--ink);font-weight:500;margin-bottom:.2em}
+h2::before{content:"✠";display:block;font-size:.5em;color:var(--gran);margin-bottom:.4em}
+h2::after{content:"";display:block;width:140px;height:3px;border-top:1px solid var(--gran);border-bottom:1px solid var(--gran);margin:.5em auto 0}
+.epi{text-align:center;margin:0 auto 2.2em;max-width:60ch}
+.epi i{display:block;font-family:"Cormorant Garamond",Georgia,serif;font-size:22px;color:var(--gran)}
+.epi span{display:block;font-size:14px;color:var(--soft);margin-top:2px}
+.read p,.cols p,.visit p,.day .read p{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.capital::first-letter{float:left;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:4.1em;line-height:.82;padding:.06em .1em 0 0;color:var(--gran)}
+.portada{text-align:center}
+.portada .cruz{font-size:30px;color:var(--gran);margin:0}
+.portada .sc{font-size:20px;color:var(--oak);margin:.4em 0 .6em}
+.portada h1{font-size:clamp(38px,6vw,66px);font-weight:500;line-height:1.08}
+.filete{width:180px;height:3px;border-top:1px solid var(--gran);border-bottom:1px solid var(--gran);margin:22px auto}
+.portada .motto{border:0;padding:0;margin:0;font-size:25px}
+.portada .note{margin:.3em 0 0}
+.portada .scene{max-width:1040px;margin:36px auto 0}
+.portada .scene img{aspect-ratio:16/9;object-fit:cover;object-position:center 75%;height:auto}
+.portada .scene figcaption{text-align:center}
+.entrada{margin:32px auto 0;text-align:left;font-size:18px}
+.scene img,.photo img,.gal a{border-radius:0}
+.scene img,.photo img,.gal img{box-shadow:0 0 0 1px var(--line)}
+nav .scroll{justify-content:center}
+nav a{font-size:18px}
+nav .brand{font-size:22px;color:var(--gran);margin-right:4px}
+@media(max-width:900px){nav .scroll{justify-content:flex-start}}
+.facts dt{font-size:16px;color:var(--gran)}
+.hours .h,.tl time,.tl li.here time{color:var(--gran)}
+.tlcols h3{text-align:center;color:var(--oak);font-size:22px}
+.card{background:transparent;border:1px solid var(--line);border-radius:0}
+.tag{border-radius:0}
+.motto{color:var(--gran)}
+footer{text-align:center}
+footer .cruz{font-size:22px;color:var(--gran);margin:0}
+footer .uiogd{font-family:"Cormorant Garamond",Georgia,serif;font-size:20px;color:var(--gran);margin:.2em 0 1em}
+@media(max-width:600px){.read p,.cols p,.visit p{text-align:left}.capital::first-letter{font-size:3.4em}}
+</style>
 <script>
 {
 const d=document.getElementById('visor'),vi=d.querySelector('img'),vc=d.querySelector('p');
