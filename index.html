@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Yermo Camaldulense de la Inmaculada Concepción: eremitas de Monte Corona en la dehesa de Los Pedroches, entre Villaralto y Fuente la Lancha (Córdoba).">
+<meta name="robots" content="noindex">
+<title>Yermo de la Inmaculada</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: sobrio, contemplativo, mucho aire; pocos tonos.
+   IDEA: la página se ordena como el propio yermo: una iglesia blanca y celdas alrededor, en la dehesa.
+   PICTURE: fotos aéreas propias del yermo en la dehesa (abril de 2026).
+   COLOUR/TYPE: blanco de cal y hábito, verde de encina, granate como acento; Cormorant Garamond + Georgia.
+   LAYOUT: bandas a todo lo ancho, columna de lectura de 68ch, cronología con fechas colgadas. */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#111511);--stone:light-dark(#f2f0ea,#1a201a);--ink:light-dark(#1d1b18,#ebe7de);--soft:light-dark(#5b564e,#b4aea2);--oak:light-dark(#2f4a2c,#9db592);--gran:light-dark(#7a1f2b,#e08c97);--line:light-dark(#dcd8ce,#2d352c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Times New Roman",serif;overflow-x:clip}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,4.2vw,44px);color:var(--oak);margin-bottom:.5em}
+h3{font-size:24px;margin-bottom:.3em}
+a{color:var(--gran)}a:focus-visible{outline:2px solid var(--gran);outline-offset:3px}
+.band{padding:clamp(36px,5vw,72px) max(5vw,16px)}.wrap{max-width:1180px;margin:0 auto}.read{max-width:68ch}
+.stone{background:var(--stone)}
+.note{font-size:14px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .scroll{display:flex;gap:4px;max-width:1180px;margin:0 auto;padding:0 max(5vw,16px);overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;display:block;padding:14px 10px;min-height:44px;font-size:15px;color:var(--ink);text-decoration:none}
+nav a:hover{color:var(--gran)}
+nav .brand{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:19px;color:var(--oak);padding-left:0;margin-right:8px}
+@media(max-width:900px){nav{position:static}}
+</style>
+<nav aria-label="Secciones"><div class="scroll">
+  <a class="brand" href="#inicio">Yermo de la Inmaculada</a>
+  <a href="#yermo">El yermo</a><a href="#historia">Historia</a><a href="#vida">La vida</a><a href="#beatos">Los beatos</a><a href="#camaldula">La Camáldula</a><a href="#galeria">Imágenes</a><a href="#bendicion">Bendición</a><a href="#visitar">Cómo llegar</a><a href="#fuentes">Fuentes</a>
+</div></nav>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(40px,6vw,64px);color:var(--ink)}
+.hero h1 span{display:block;font-size:.5em;font-weight:500;color:var(--oak);margin-bottom:.35em}
+.hero .lead{font-size:18px;margin:1em 0}
+.motto{font-family:"Cormorant Garamond",Georgia,serif;font-style:italic;font-size:22px;color:var(--gran);border-top:1px solid var(--line);padding-top:.8em;margin-top:1.4em}
+.motto small{display:block;font-family:Georgia,serif;font-style:normal;font-size:14px;color:var(--soft)}
+.scene{margin:0}.scene img{width:100%;height:auto;display:block;border-radius:4px}
+.scene figcaption{margin-top:8px}
+.photo{margin:28px 0 0}.photo img{width:100%;height:auto;display:block;border-radius:4px}.photo figcaption{margin-top:8px}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header class="band" id="inicio"><div class="wrap hero">
+  <div>
+    <h1><span>Eremitas Camaldulenses de Monte Corona</span>Yermo Camaldulense de la Inmaculada Concepción</h1>
+    <p class="lead">Una comunidad de monjes ermitaños asentada desde 2023 en la finca El Jardal, en plena dehesa de Los Pedroches, entre Villaralto y Fuente la Lancha (término de Hinojosa del Duque, Córdoba).</p>
+    <p>Es el segundo yermo de la Congregación en España, fundado desde el de Nuestra Señora de Herrera, y se levanta en tierras que pertenecieron a dos beatos mártires de Villaralto.</p>
+    <p class="motto">O beata solitudo, o sola beatitudo!<small>«¡Oh bienaventurada soledad, oh única bienaventuranza!», lema tradicional de la vida eremítica.</small></p>
+  </div>
+  <figure class="scene">
+    <img src="img/portada.jpg" width="1800" height="1350" alt="Vista aérea del yermo: la casa del antiguo cortijo, el porche con espadaña y, al fondo del compás, la iglesia blanca entre encinas">
+    <figcaption class="note">La casa del antiguo cortijo, el porche de entrada y, al fondo del compás, la iglesia de la Inmaculada. Foto: Pablo Santana, abril de 2026.</figcaption>
+  </figure>
+</div></header>
+
+<style>
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:1px solid var(--line);margin-top:24px}
+.facts div{padding:16px 18px 16px 0;border-bottom:1px solid var(--line)}
+.facts dt{font-size:14px;color:var(--soft)}.facts dd{margin:2px 0 0;font-size:17px}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:800px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.facts{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band stone" id="yermo"><div class="wrap">
+  <h2>El yermo</h2>
+  <div class="two">
+    <div class="read">
+      <p>En la tradición camaldulense, un <em>yermo</em> es un monasterio de ermitaños: cada monje vive solo en su celda, una casita independiente con su pequeño huerto, y la comunidad se reúne en la iglesia para la liturgia. Une así la soledad del eremita con la regla, la obediencia y la vida común de los monjes benedictinos.</p>
+      <p>El de la Inmaculada se encuentra en la finca El Jardal, una dehesa de encinas donde, según quienes lo han visitado, Los Pedroches empiezan a parecerse a Extremadura. Se levantó a partir de un antiguo cortijo con una pequeña capilla, y las obras —entrada al recinto, dependencias comunes y ermitas— se han pagado con donativos y con la ayuda del Cabildo de la Catedral de Córdoba.</p>
+    </div>
+    <div class="read">
+      <p>La iglesia, consagrada en enero de 2026, es amplia, blanca y desnuda de adornos. La preside una imagen de la Inmaculada, a la que los monjes llaman «Señora del Yermo». La Inmaculada Concepción es la patrona principal de la Congregación desde su acta fundacional de 1524, y el yermo lleva su nombre en memoria del quinto centenario de los yermos de Monte Corona.</p>
+      <p>Hay además un refectorio común, que solo se usa unas seis veces al año: Navidad, Pascua, la Inmaculada y otras grandes solemnidades. El resto del año cada ermitaño come en su celda.</p>
+    </div>
+  </div>
+  <figure class="photo">
+    <img src="img/dehesa.jpg" width="1800" height="1350" loading="lazy" alt="El yermo visto desde lo alto: iglesia, casa del cortijo y celdas blancas con sus cercados repartidas entre las encinas de la dehesa">
+    <figcaption class="note">Las celdas, cada una con su huerto cercado, se reparten entre las encinas alrededor de la iglesia.</figcaption>
+  </figure>
+  <div class="two" style="margin-top:28px">
+    <figure class="photo" style="margin:0"><img src="img/porteria.jpg" width="1400" height="1054" loading="lazy" alt="Porche de la portería con su espadaña y campana, entre las tapias blancas del compás"><figcaption class="note">La portería, con su campana. Bajo el porche, azulejos de la Inmaculada y del beato Pablo Giustiniani.</figcaption></figure>
+    <div class="read">
+      <h3>Al llegar</h3>
+      <p>Junto a la cadena de la campana de la portería, un azulejo recuerda al que llega el saludo tradicional:</p>
+      <p class="motto" style="border:0;padding:0;margin:.6em 0">¡Oh! Cuán ingrato sería<br>quien a este yermo llegare<br>y al entrar se olvidase<br>de decir «Ave María»,<br>como quien dentro y oída<br>expresión tan celestial<br>no responda puntual<br>«Sin pecado concebida».</p>
+    </div>
+  </div>
+  <dl class="facts">
+    <div><dt>Nombre</dt><dd>Yermo Camaldulense de la Inmaculada Concepción</dd></div>
+    <div><dt>Congregación</dt><dd>Eremitas Camaldulenses de Monte Corona</dd></div>
+    <div><dt>Lugar</dt><dd>Finca El Jardal, término de Hinojosa del Duque</dd></div>
+    <div><dt>Diócesis</dt><dd>Córdoba</dd></div>
+    <div><dt>Fundación</dt><dd>29 de junio de 2023, desde el Yermo de Herrera</dd></div>
+    <div><dt>Superior</dt><dd>P. Pablo Gordillo</dd></div>
+    <div><dt>Monjes</dt><dd>Dos fundadores; en 2025 tomó el hábito el Hno. Agustín. Número actual: <span class="tag">en estudio</span></dd></div>
+    <div><dt>Celdas</dt><dd>10 construidas de 12 proyectadas (octubre de 2026)</dd></div>
+  </dl>
+</div></section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;max-width:820px}
+.tl li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:20px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tl time{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;font-size:22px;line-height:1.2;color:var(--gran);white-space:nowrap}
+.tl b{font-weight:normal;color:var(--oak)}
+.tl li.here time{color:var(--oak)}
+@media(max-width:560px){.tl li{grid-template-columns:minmax(0,1fr);gap:2px}}
+</style>
+<section class="band" id="historia"><div class="wrap">
+  <h2>Historia</h2>
+  <p class="read">La fundación es reciente, pero recoge tres hilos antiguos: la familia eremítica de san Romualdo, la tradición de ermitaños de Córdoba y la memoria de los mártires de Villaralto.</p>
+  <ol class="tl" id="tl"></ol>
+</div></section>
+
+<style>
+.day{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.hours{list-style:none;margin:0;padding:0}
+.hours li{display:grid;grid-template-columns:5.5em minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.hours .h{font-family:"Cormorant Garamond",Georgia,serif;font-size:26px;font-weight:600;color:var(--oak);white-space:nowrap;line-height:1.1}
+.tag{display:inline-block;font-size:13px;color:var(--gran);border:1px solid currentColor;border-radius:3px;padding:0 6px;margin-left:6px;vertical-align:2px}
+@media(max-width:800px){.day{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band stone" id="vida"><div class="wrap">
+  <h2>La vida en el yermo</h2>
+  <div class="day">
+    <div class="read">
+      <p>La jornada gira en torno a la oración litúrgica, desde Maitines, a las cuatro de la madrugada, hasta Completas, con siete Horas litúrgicas en común al día y dos ratos de lectio divina, y se completa con trabajo y estudio o lectura. El Oficio divino se canta en tono recto, sobrio y sin melodía. A las 19:30 la comunidad se reúne en capítulo antes de Completas.</p>
+      <p>Los camaldulenses tienen identidad benedictina; lo que los distingue de benedictinos, cistercienses y trapenses es el carácter eremítico. Como los cartujos, combinan la soledad de la celda con elementos comunitarios. Entre sus rasgos destacan la oración litúrgica en común, la discreción benedictina y la acogida de huéspedes.</p>
+      <p>Es una vocación minoritaria, pensada para comunidades pequeñas, en torno a seis ermitaños, y los yermos suelen contar con doce celdas.</p>
+    </div>
+    <div>
+      <figure class="photo" style="margin:0 0 24px"><img src="img/coro2.jpg" width="1400" height="1054" loading="lazy" alt="Coro de la casa con atriles de madera, lámparas de lectura y la puerta de entrada"><figcaption class="note">El coro de la casa del cortijo, con los atriles de cada monje (2024).</figcaption></figure>
+      <h3>Horario de la comunidad</h3>
+      <ul class="hours">
+        <li><span class="h">3:40</span><span>Levantarse</span></li>
+        <li><span class="h">4:00</span><span>Maitines y lectio divina</span></li>
+        <li><span class="h">6:00</span><span>Laudes, santa misa, Tercia y colación</span></li>
+        <li><span class="h">8:30</span><span>Trabajo</span></li>
+        <li><span class="h">11:40</span><span>Fin del trabajo</span></li>
+        <li><span class="h">12:00</span><span>Ángelus, Sexta, examen y comida</span></li>
+        <li><span class="h">14:15</span><span>Nona y oraciones suplementarias</span></li>
+        <li><span class="h">17:30</span><span>Vísperas y lectio divina</span></li>
+        <li><span class="h">19:00</span><span>Cena</span></li>
+        <li><span class="h">19:30</span><span>Reunión capitular, Completas y descanso</span></li>
+      </ul>
+      <p class="note">Domingos y solemnidades: igual, salvo Laudes, santa misa y colación a las 6:30, y Tercia a las 9:00. Según el horario expuesto en el yermo, que termina con la divisa benedictina U.I.O.G.D. («Para que en todo sea Dios glorificado»).</p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.beatos{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px);align-items:start}
+.card{background:var(--stone);border-radius:4px;padding:24px}
+.card p{margin:.4em 0}
+@media(max-width:800px){.beatos{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="beatos"><div class="wrap beatos">
+  <div class="read">
+    <h2>Los beatos de El Jardal</h2>
+    <p>La finca El Jardal, de 181 hectáreas, perteneció a los beatos <strong>Isidoro Fernández Rubio</strong> e <strong>Isidra Fernández Palomero</strong>, naturales de Villaralto. Él era labrador; ella, presidenta de la Acción Católica local. Se casaron en la parroquia de Villaralto el 25 de diciembre de 1918 y tuvieron tres hijos: Isidoro, Francisco e Isidra.</p>
+    <p>En el verano de 1936, durante la persecución religiosa, dejaron a sus hijos con familiares en Dos Torres. Al intentar volver fueron detenidos, y el 16 de agosto de 1936 los mataron en la mina de Cantos Blancos, en Alcaracejos. La Iglesia reconoció que murieron por odio a la fe, y el papa Francisco los beatificó, junto a Elías Medina y 126 compañeros, el 16 de octubre de 2021 en la catedral de Córdoba.</p>
+    <p>Los monjes los tienen por copatronos del yermo, y su retrato preside una de las salas de la casa.</p>
+    <p>Dos de sus hijos, Francisco e Isidra Fernández Fernández, dejaron en testamento la finca al Obispado de Córdoba. De ella se reservó una parte para el nuevo yermo.</p>
+  </div>
+  <aside class="card">
+    <figure class="photo" style="margin:0 0 16px"><img src="img/beatos.jpg" width="1200" height="904" loading="lazy" alt="Retrato antiguo de Isidra e Isidoro Fernández, con una cartela que resume su vida y martirio"><figcaption class="note">Retrato de los beatos expuesto en el yermo.</figcaption></figure>
+    <h3>En Villaralto</h3>
+    <p>Desde el 26 de noviembre de 2021 la parroquia de San Pedro Apóstol de Villaralto tiene un retablo dedicado al matrimonio, obra del escultor Antonio Bernal, bendecido por el obispo Demetrio Fernández.</p>
+
+  </aside>
+</div></section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:8px}
+.cols h3{color:var(--gran)}
+@media(max-width:860px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band stone" id="camaldula"><div class="wrap">
+  <h2>La Camáldula</h2>
+  <div class="cols">
+    <div><h3>San Romualdo</h3><figure class="photo" style="margin:0 0 12px"><img src="img/romualdo.jpg" width="678" height="900" loading="lazy" alt="Icono de san Romualdo con un libro abierto y una pequeña iglesia"><figcaption class="note">Icono de san Romualdo en la casa.</figcaption></figure><p>Monje de Rávena, muerto en 1027, fundó o reformó muchos monasterios y ermitas. Hacia 1012 levantó en la diócesis de Arezzo el yermo de Camaldoli, que da nombre a la orden. Su fiesta es el 19 de junio.</p></div>
+    <div><h3>Monte Corona</h3><figure class="photo" style="margin:0 0 12px"><img src="img/giustiniani.jpg" width="678" height="900" loading="lazy" alt="Azulejo azul y amarillo del beato Pablo Giustiniani escribiendo junto a un crucifijo"><figcaption class="note">El beato Pablo Giustiniani, en un azulejo de la portería.</figcaption></figure><p>En el siglo XVI el beato Pablo Giustiniani impulsó una reforma de vida eremítica más estricta, origen de la Congregación de Eremitas Camaldulenses de Monte Corona, cuya familia cumplió 500 años en 2024. Tiene yermos en Italia, Polonia, España, Colombia y Venezuela, entre otros países.</p></div>
+    <div><h3>En España</h3><p>Hasta esta fundación, la única casa de la Congregación en España era el Yermo de Nuestra Señora de Herrera (Miranda de Ebro, Burgos, junto a Haro), fundado el 19 de junio de 1924, fiesta de san Romualdo, en un antiguo monasterio cisterciense.</p></div>
+  </div>
+  <div class="read" style="margin-top:28px">
+    <h3>¿Por qué Córdoba?</h3>
+    <p>Los propios monjes dieron tres razones: la acogida generosa de la diócesis, con el obispo Demetrio Fernández como principal impulsor; la falta de vida monástica contemplativa masculina en la mitad sur de España, donde solo estaba el monasterio trapense de Santa María de las Escalonias (Hornachuelos), al que el yermo quiere complementar; y la larga tradición eremítica cordobesa, que algunos remontan a Osio y que se interrumpió en 1956, cuando desaparecieron los Ermitaños de Belén de las Ermitas de Córdoba.</p>
+  </div>
+</div></section>
+
+<style>
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.gal figure{margin:0}.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;border-radius:4px}
+.gal figcaption{margin-top:6px}
+@media(max-width:800px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.gal{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band stone" id="galeria"><div class="wrap">
+  <h2>Imágenes</h2>
+  <div class="gal" id="gal"></div>
+  <p class="note" style="margin-top:16px">Fotografías de Pablo Santana, abril de 2024 y abril de 2026.</p>
+</div></section>
+
+<section class="band" id="bendicion"><div class="wrap">
+  <h2>La bendición de las ermitas</h2>
+  <p class="read">El obispo Demetrio Fernández recorrió el yermo con la comunidad para bendecir las nuevas ermitas: la portería, cada celda por fuera y por dentro, y sus huertos. Cada ermita lleva sobre la puerta un azulejo con su nombre.</p>
+  <div class="gal" id="gal2"></div>
+  <p class="note" style="margin-top:16px">Fotografías: Diócesis de Córdoba, publicadas con permiso.</p>
+</div></section>
+
+<style>
+.visit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px)}
+.steps{margin:0;padding-left:1.3em}.steps li{margin:.4em 0}
+@media(max-width:800px){.visit{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="visitar"><div class="wrap visit">
+  <div class="read">
+    <h2>Cómo llegar</h2>
+    <ol class="steps">
+      <li>Desde Villaralto o desde Fuente la Lancha, tomar la pequeña carretera que une ambos pueblos, al norte de Córdoba, en Los Pedroches.</li>
+      <li>Dejar la carretera por un camino de tierra, escabroso, que avanza entre encinas, cercas y vacas.</li>
+      <li>Tras unos dos kilómetros aparece el yermo.</li>
+    </ol>
+    <p>Una flecha de madera con la palabra «Yermo» señala el desvío, y a la entrada del recinto una placa de granito con el escudo de la Congregación da su nombre.</p>
+    <figure class="photo" style="margin:16px 0"><img src="img/placa.jpg" width="1400" height="1054" loading="lazy" alt="Placa de granito con el escudo camaldulense y la inscripción Yermo Camaldulense de la Inmaculada Concepción, bajo una encina"><figcaption class="note">La placa de la entrada.</figcaption></figure>
+    <p><a href="https://www.openstreetmap.org/search?query=Villaralto%2C%20C%C3%B3rdoba">Villaralto en OpenStreetMap</a> · <a href="https://www.openstreetmap.org/search?query=Fuente%20la%20Lancha%2C%20C%C3%B3rdoba">Fuente la Lancha</a></p>
+  </div>
+  <div class="read">
+    <h3>Antes de ir</h3>
+    <p>Es un lugar de soledad y silencio. Junto a la capilla hay una casa de los monjes y de visitas, bendecida en julio de 2023, pero no constan públicamente sus normas de acceso, ni horarios de misa abiertos al público ni condiciones de alojamiento: <span class="tag">en estudio</span></p>
+    <p>Lo prudente es preguntar antes a través del <a href="https://www.diocesisdecordoba.es">Obispado de Córdoba</a>, propietario de la finca (C/ Torrijos, 12, 14003 Córdoba · teléfono 957 49 64 74), y respetar el camino y el ganado de la dehesa.</p>
+  </div>
+</div></section>
+
+<style>
+.src{margin:0;padding-left:1.2em;max-width:80ch}.src li{margin:.5em 0}
+footer{border-top:1px solid var(--line);font-size:14px;color:var(--soft)}
+</style>
+<section class="band stone" id="fuentes"><div class="wrap">
+  <h2>Fuentes</h2>
+  <ul class="src">
+    <li>Gloria Alcaide, «Nueva incorporación al Yermo Camaldulense», <a href="https://diocesisdecordoba.es/noticias/nueva-incorporacion-al-yermo-camaldulense">Diócesis de Córdoba</a>, 20 de marzo de 2025.</li>
+    <li>«El yermo es una fuente de gracia inimaginable para la diócesis», <a href="https://diocesisdecordoba.es/noticias/el-yermo-es-una-fuente-de-gracia-inimaginable-para-la-diocesis">Diócesis de Córdoba</a>, 20 de marzo de 2024.</li>
+    <li>«El obispo bendice la capilla del nuevo yermo camaldulense», <a href="https://diocesisdecordoba.es/noticias/el-obispo-bendice-la-capilla-del-nuevo-yermo-camaldulense">Diócesis de Córdoba</a>, 30 de junio de 2023.</li>
+    <li>«El obispo consagra la iglesia del Yermo Camaldulense», <a href="https://diocesisdecordoba.es/noticias/el-obispo-bendice-el-altar-del-yermo-camaldulense">Diócesis de Córdoba</a>, 31 de enero de 2026.</li>
+    <li>Alberto José González Chaves, «O beata solitudo, o sola beatitudo!», <a href="https://infovaticana.com/2026/10/04/o-beata-solitudo-o-sola-beatitudo/">InfoVaticana</a>, 4 de octubre de 2026.</li>
+    <li>«La vida eremítica, una vocación claramente minoritaria en el seno de la Iglesia», entrevista al P. Pablo Gordillo, <a href="https://www.eldebate.com/espana/la-voz-de-cordoba/religion-y-cofradias/20230813/vida-eremitica-vocacion-claramente-minoritaria-seno-iglesia_133700.html">El Debate (La Voz de Córdoba)</a>, 13 de agosto de 2023.</li>
+    <li>«El obispo de Córdoba bendice las nuevas dependencias del Yermo de los Eremitas Camaldulenses», <a href="https://infovaticana.com/2024/03/22/el-obispo-de-cordoba-bendice-las-nuevas-dependencias-del-yermo-de-los-eremitas-camaldulenses/">InfoVaticana</a>, 22 de marzo de 2024.</li>
+    <li>Ayuntamiento de Hinojosa del Duque, anuncio 4.607/2023, <a href="https://bop.dipucordoba.es/visor-pdf/28-11-2023/BOP-A-2023-4607.pdf">BOP de Córdoba</a>, 28 de noviembre de 2023.</li>
+    <li>«Isidra Fernández Palomero e Isidoro Fernández Rubio», <a href="https://www.religionenlibertad.com/blogs/victor-in-vinculis/211129/isidra-fernandez-palomero-e-isidoro-fernandez-rubio_91902.html">Religión en Libertad</a>.</li>
+    <li>Javier Onrubia Rebuelta, «Del monasterio de Santa María del Parral al Yermo Camaldulense de Nuestra Señora de Herrera», <a href="https://cvc.cervantes.es/LENGUA/escritor_misionero/vol_05/20_onrubia.pdf">Centro Virtual Cervantes</a>.</li>
+  </ul>
+  <p class="note">Las informaciones marcadas «en estudio» no se han podido verificar en fuentes públicas.</p>
+</div></section>
+
+<footer class="band"><div class="wrap">Yermo Camaldulense de la Inmaculada Concepción · Villaralto – Hinojosa del Duque (Córdoba) · Página informativa no oficial. Fotografías: Pablo Santana y Diócesis de Córdoba.</div></footer>
+
+<script>
+{
+const T=[
+ ["h. 1012","San Romualdo funda el yermo de Camaldoli, en la diócesis de Arezzo (Italia)."],
+ ["1524","Acta fundacional de la Congregación de Monte Corona, fruto de la reforma del beato Pablo Giustiniani. La Inmaculada, patrona principal."],
+ ["25 dic 1918","Isidoro Fernández Rubio e Isidra Fernández Palomero se casan en la parroquia de Villaralto."],
+ ["19 jun 1924","Se funda el Yermo de Nuestra Señora de Herrera (Burgos), primera casa de la Congregación en España."],
+ ["Verano 1936","Isidoro e Isidra son detenidos y asesinados durante la persecución religiosa."],
+ ["1956","Desaparecen los Ermitaños de Belén de las Ermitas de Córdoba: se interrumpe la vida eremítica en la diócesis."],
+ ["16 oct 2021","Beatificación en la catedral de Córdoba de 127 mártires, entre ellos el matrimonio de Villaralto."],
+ ["h. 2022","El capítulo de la Congregación decide fundar un yermo en Córdoba, en parte de la finca El Jardal legada al Obispado."],
+ ["29 jun 2023","Fecha de fundación del yermo. El obispo Demetrio Fernández bendice la capilla, levantada en un antiguo cortijo, y un cuadro de la Inmaculada; celebra la misa y reserva por primera vez el Santísimo en la casa de los monjes."],
+ ["Julio 2023","Bendición de la casa de los monjes y de visitas, anexa a la capilla."],
+ ["Oct 2023","El Ayuntamiento de Hinojosa del Duque tramita la casa de espiritualidad camaldulense en el paraje Jardal."],
+ ["19 mar 2024","En la fiesta de san José, el obispo Demetrio Fernández bendice las nuevas instalaciones y llama al yermo «una fuente de gracia inimaginable» para la Iglesia y la diócesis."],
+ ["18 mar 2025","El hermano Agustín toma el hábito, primera incorporación a la comunidad. Preside el P. Pablo Gordillo, superior, con asistencia del obispo Demetrio Fernández."],
+ ["Enero 2026","El obispo Jesús Fernández consagra la iglesia del yermo, con el obispo emérito, el cabildo y los alcaldes de Hinojosa del Duque y Villaralto. Hay nueve ermitas levantadas."],
+ ["Octubre 2026","Diez de las doce celdas proyectadas están construidas."]
+];
+const G=[
+ ["fachada","La fachada de la iglesia, consagrada en 2026, con su compás cerrado"],
+ ["espadana","La espadaña, con dos campanas y la cruz sobre una corona"],
+ ["cruz","La cruz de la espadaña sobre la dehesa de Los Pedroches"],
+ ["cortijo","La casa del antiguo cortijo, con su pequeña espadaña, y la iglesia detrás"],
+ ["celdas","La iglesia y, detrás, las celdas entre las encinas"],
+ ["camino","El yermo y el camino de tierra que llega hasta él"],
+ ["flecha","La flecha que señala el camino, entre flores de primavera"],
+ ["capilla","La capilla provisional, con la Inmaculada y el sagrario (2024)"],
+ ["sala","Sala con biblioteca en la casa del antiguo cortijo"]
+];
+document.getElementById('gal').innerHTML=G.map(([f,t])=>`<figure><img src="img/${f}.jpg" loading="lazy" alt="${t}"><figcaption class="note">${t}</figcaption></figure>`).join('');
+const G2=[
+ ["d_bendicion","El obispo bendice ante la portería, rodeado por la comunidad"],
+ ["d_monjes","Tres de los monjes del yermo"],
+ ["d_puerta","Bendición de la ermita del beato Pablo Giustiniani"],
+ ["d_celda","Bendición del interior de una celda"],
+ ["d_nombre","Azulejo con el nombre de una ermita: Inmaculada Concepción"],
+ ["d_huerto","El huerto de una celda, recién cavado, con una cruz de ramas"],
+ ["d_umbral","La comunidad, vista desde la portería"],
+ ["d_camino","Camino de las ermitas entre las encinas"],
+ ["d_dehesa","Dos monjes en la dehesa en flor"],
+ ["d_manos","Las manos de un ermitaño sobre el hábito"]
+];
+document.getElementById('gal2').innerHTML=G2.map(([f,t])=>`<figure><img src="img/${f}.jpg" loading="lazy" alt="${t}"><figcaption class="note">${t}</figcaption></figure>`).join('');
+document.getElementById('tl').innerHTML=T.map(([d,t],i)=>`<li class="${i>7?'here':''}"><time>${d}</time><span>${t}</span></li>`).join('');
+}
+</script>
+</body>
+</html>
